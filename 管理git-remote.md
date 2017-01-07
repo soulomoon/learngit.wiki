@@ -1,8 +1,8 @@
-查看当前的remote 名称和地址：
+查看当前的remote 名称和地址：  
 `>git remote -v`
-重新设置remote 对应名称的地址：
+重新设置remote 对应名称的地址：  
 `git remote set-url origin https://new.url.here`
-删除remote：
+删除remote：  
 `git remote remove origin`（origin是那个remote的名称）
-增加remote：
+增加remote：  
 `git remote add origin https://new.url.here`
