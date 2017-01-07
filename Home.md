@@ -32,8 +32,7 @@
 ##3：上传到github
 3.1：此时尝试直接推送：`git push`,会出现如下提示，去指定github的repo的地址  
   
-3.2：找到之前创建的git的repo，找到自己repo对应的https地址：`https://github.com/soulomoon/test.git`  
-，按照这个提示`git remote add <name> <url>`，
+3.2：找到之前创建的git的repo，找到自己repo对应的https地址：`https://github.com/soulomoon/test.git`，按照这个提示`git remote add <name> <url>`，
 输入：  
 `>git remote add origin https://github.com/soulomoon/test.git`  
 回车，远程地址设置成功。  
