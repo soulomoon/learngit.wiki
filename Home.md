@@ -5,9 +5,11 @@
 1.1: 新建一个文件夹名为test  
   
 1.2：打开powershell  
+<div align=center><img width="300" height="300" src="https://github.com/soulomoon/learngit/blob/master/IMG_3848.JPG"/></div>
 
   
 1.3：获取test文件夹完整的路径  
+<div align=center><img width="300" height="300" src="https://github.com/soulomoon/learngit/blob/master/IMG_3849.JPG"/></div>
   
 1.4：在powershell 输入cd+文件夹路径进入该文件夹：  
 `>cd ‪C:\Users\fwy99\Desktop\test`  
@@ -15,6 +17,7 @@
 1.5: 初始化git文件夹,同样是powershell，  
 `>git init`  
   
+<div align=center><img width="300" height="300" src="https://github.com/soulomoon/learngit/blob/master/IMG_3850.JPG"/></div>
 1.6：完成，此时你获得了一个有git的文件夹，此时git会自动追踪文件夹内变化（以后详细了解）
   
   
@@ -46,7 +49,7 @@
 
 ##4：日后使用 
 经过第一次push后，步骤就会得到简化。
-例如假如文件夹内文件有修改或者增删按照下面：
+例如假如文件夹内文件有修改或者增删按照下面：  
 4.1：追踪所有新变化：
 `>git add -A`
   
