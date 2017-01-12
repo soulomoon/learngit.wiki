@@ -22,7 +22,7 @@
   
   
 ##2：用git创建文件并保存状态  
-2.1：在文件夹内创建一个文件：  
+2.1：在文件夹内创建一个文件(you can get it done, no matter how you create the file)：  
 `>ni file.txt`  
   
 2.2：确认git对文件夹内所有新建文件的追踪：  
