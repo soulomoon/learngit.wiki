@@ -11,3 +11,5 @@
   
 4 ssl问题出现的话可以用  
 `git config http.sslVerify "false"`
+
+[vultr](http://www.vultr.com/?ref=7044846-3B)
