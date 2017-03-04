@@ -6,3 +6,11 @@
 `>git remote remove origin`（origin是那个remote的名称）  
 增加remote：  
 `>git remote add origin https://new.url.here`  
+
+设置某个remote作为upstream  
+先拉取所有分支：  
+`>git fetch --all`  
+然后列出来：  
+`>git branch -a `  
+追踪其中一个：  
+`>git branch -u upstream/foo`
