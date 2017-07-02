@@ -1,7 +1,7 @@
 #用git把文件上传到github指定文件夹内
   
 
-##1：创建git文件夹：
+## 1：创建git文件夹：
 1.1: 新建一个文件夹名为test  
   
 1.2：打开powershell  
@@ -21,7 +21,7 @@
 1.6：完成，此时你获得了一个有git的文件夹，此时git会自动追踪文件夹内变化（以后详细了解）
   
   
-##2：用git创建文件并保存状态  
+## 2：用git创建文件并保存状态  
 2.1：在文件夹内创建一个文件(you can get it done, no matter how you create the file)：  
 `>ni file.txt`  
   
@@ -32,7 +32,7 @@
 `>git commit -m "what ever you like"`
   
 
-##3：上传到github
+## 3：上传到github
 3.1：此时尝试直接推送：`git push`,会出现如下提示，去指定github的repo的地址  
   
 3.2：找到之前创建的git的repo，找到自己repo对应的https地址：`https://github.com/soulomoon/test.git`，按照这个提示`git remote add <name> <url>`，
@@ -47,7 +47,7 @@
 并且同时已经完成第一次git push.
   
 
-##4：日后使用 
+## 4：日后使用 
 经过第一次push后，步骤就会得到简化。
 例如假如文件夹内文件有修改或者增删按照下面：  
 4.1：追踪所有新变化：
